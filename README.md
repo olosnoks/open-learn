@@ -1,6 +1,7 @@
 # OpenLearn
 
 A live, host-led quiz game in the style of Kahoot: the host projects a question, players answer on their phones, and the leaderboard updates after every round. It runs on Cloudflare's free tier (Workers, Durable Objects, D1), so a school or a team can run its own copy at no cost.
+\nLive site: https://live-quiz.olosnoks.com
 
 ![Screenshot placeholder: host screen during a question](docs/images/screenshot.png)
 <!-- TODO: add docs/images/screenshot.png -->
